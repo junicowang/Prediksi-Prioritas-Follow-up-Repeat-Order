@@ -60,7 +60,7 @@ Kalau tim menghubungi pelanggan sesuai urutan skor:
 ```
 .
 ├── README.md
-├── SPARC_Repeat_Order.ipynb    # notebook utama (EDA, preprocessing, modeling, evaluasi)
+├── Code.ipynb    # notebook utama (EDA, preprocessing, modeling, evaluasi)
 └── prioritas_followup.csv      # dibuat otomatis saat notebook dijalankan
 ```
 
